@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador de Proteção Excel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      color: #fff;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #3b82f6;
+    }
+
+    .header {
+      margin-bottom: 30px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1e293b;
+      color: #60a5fa;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 36px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: #94a3b8;
+      line-height: 1.6;
+    }
+
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .feature {
+      background: #111827;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 18px;
+      border-radius: 16px;
+    }
+
+    .feature h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .feature span {
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    .panel {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    input,
+    select {
+      background: #111827;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 16px;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+    }
+
+    .buttons {
+      display: flex;
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    button {
+      flex: 1;
+      border: none;
+      border-radius: 14px;
+      padding: 16px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid #334155;
+    }
+
+    .btn-secondary:hover {
+      border-color: #3b82f6;
+    }
+
+    .status {
+      margin-top: 20px;
+      background: #052e16;
+      border: 1px solid #166534;
+      padding: 18px;
+      border-radius: 14px;
+      color: #86efac;
+      font-size: 14px;
+    }
+
+    .footer {
+      margin-top: 24px;
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media(max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT -->
+    <div class="card">
+
+      <div class="header">
+        <div class="badge">
+          🔒 OPENPYXL + PYTHON
+        </div>
+
+        <h1>
+          Gerenciador de Proteção Excel
+        </h1>
+
+        <p>
+          Plataforma para desbloqueio de planilhas e replicação de hash de proteção entre arquivos Excel.
+          Solução otimizada para fluxos corporativos, engenharia reversa de proteção e automação operacional.
+        </p>
+      </div>
+
+      <div class="features">
+
+        <div class="feature">
+          <h3>🔓 Desbloqueio Automatizado</h3>
+          <span>
+            Remove proteções de múltiplas abas utilizando OpenPyXL.
+          </span>
+        </div>
+
+        <div class="feature">
+          <h3>🧬 Clonagem de Hash</h3>
+          <span>
+            Replica estruturas de proteção originais sem necessidade da senha.
+          </span>
+        </div>
+
+        <div class="feature">
+          <h3>⚡ Processamento Inteligente</h3>
+          <span>
+            Geração automática de novos arquivos com versionamento seguro.
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="card">
+
+      <div class="panel">
+
+        <div class="input-group">
+          <label>Modo de Operação</label>
+
+          <select>
+            <option>Desbloquear Planilha</option>
+            <option>Bloquear com Hash Original</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Arquivo Alvo (.xlsx)</label>
+
+          <input type="text" placeholder="C:\Planilhas\arquivo.xlsx">
+        </div>
+
+        <div class="input-group">
+          <label>Arquivo Original (Hash)</label>
+
+          <input type="text" placeholder="C:\Planilhas\original.xlsx">
+        </div>
+
+        <div class="buttons">
+          <button class="btn-primary">
+            Executar Processo
+          </button>
+
+          <button class="btn-secondary">
+            Selecionar Arquivo
+          </button>
+        </div>
+
+        <div class="status">
+          ✔ Processamento concluído com sucesso.
+          Arquivo salvo na pasta de destino.
+        </div>
+
+      </div>
+
+      <div class="footer">
+        Desenvolvido com Python + OpenPyXL | Interface Enterprise UI
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
